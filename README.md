@@ -12,7 +12,7 @@ Your default browser should open to [http://127.0.0.1:8080](http://127.0.0.1:808
 
 The purpose of this project is to further my understanding of Rust as a full-stack language, integrating a Rust back-end with a web front-end using Actix Web and Tera templates. It also demonstrates handling form submissions, file I/O, and dynamic page rendering.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://www.youtube.com/watch?v=CXsOZNdLy4Y)
 
 # Web Pages
 
